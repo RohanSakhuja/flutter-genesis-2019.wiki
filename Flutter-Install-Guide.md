@@ -26,7 +26,7 @@ Here’s a comprehensive guide to installing Flutter and Android Studios onto yo
             “User variables” select path variable and click edit. \
  d.In new dialog box click on New button, pasted the path to your Flutter bin folder. Then click OK. (Move 
         up the flutter path to the top, using the "Move Up" option on the right).\
-![Flutter Path] (http://flutter-tutorials.com/wp-content/uploads/2017/08/Screenshot_4-1.png)
+![Flutter Path](http://flutter-tutorials.com/wp-content/uploads/2017/08/Screenshot_4-1.png)
      e. In new dialog box click on New button, pasted the path to your Flutter bin folder. Then click OK. (Move up the flutter path to the top, using the "Move Up" option on the right).
 ![Flutter Path](http://flutter-tutorials.com/wp-content/uploads/2017/08/Screenshot_5-1.png)
 
