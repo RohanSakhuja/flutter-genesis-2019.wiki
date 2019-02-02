@@ -26,10 +26,12 @@ Here’s a comprehensive guide to installing Flutter and Android Studios onto yo
             “User variables” select path variable and click edit. \
  d.In new dialog box click on New button, pasted the path to your Flutter bin folder. Then click OK. (Move 
         up the flutter path to the top, using the "Move Up" option on the right).\
+![Flutter Path] (http://flutter-tutorials.com/wp-content/uploads/2017/08/Screenshot_4-1.png)
      e. In new dialog box click on New button, pasted the path to your Flutter bin folder. Then click OK. (Move up the flutter path to the top, using the "Move Up" option on the right).
+![Flutter Path](http://flutter-tutorials.com/wp-content/uploads/2017/08/Screenshot_5-1.png)
 
 4. Moving on to Android Studio- download and install it from https://developer.android.com/studio  and prepare yourself for a somewhat long wait. Once it is installed, go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Platform-Tools, and Android SDK Build-Tools, which are required by Flutter when developing for Android.  Also, install Google USB Driver as we are going to use our phones to run the apps we create. \
-![Installing Android SDK] (http://flutter-tutorials.com/wp-content/uploads/2017/08/Capture.png)
+![Installing Android SDK](http://flutter-tutorials.com/wp-content/uploads/2017/08/Capture.png)
 
 5. We recommend using an editor like VSCode, a lightweight editor with flutter support, which you can download and add on the Flutter plugin. (https://code.visualstudio.com/) \
 a. Start VS Code. \
@@ -39,7 +41,7 @@ d. Type “flutter” in the extensions search field, select Flutter in the list
 e. Click Reload to Activate to reload VS Code. 
 6. The last Step would be to open up your console terminal (command prompt) and execute the command - flutter doctor which checks your environment and displays a report of the status of your Flutter installation. It will also point out any issues that need resolving.  
 7.Open up a new flutter project which has a demo app that’s pre-written. Run the app to get a feel of how flutter works.
-
+![Flutter Doctor](http://flutter-tutorials.com/wp-content/uploads/2017/08/Capture54.png)
 
 
 ### Linux -
@@ -64,7 +66,7 @@ e. Click Reload to Activate to reload VS Code.
 
 8. The last Step would be to open up your console terminal (command prompt) and execute the command - flutter doctor which checks your environment and displays a report of the status of your Flutter installation. It will also point out any issues that need resolving. 
 9. Open up a new flutter project which has a demo app that’s pre-written. Run the app to get a feel of how flutter works.
-
+![Flutter Doctor](http://flutter-tutorials.com/wp-content/uploads/2017/08/Capture54.png)
 ### MacOS-
 
 1. Make sure you have git installed in your systems. If not, follow the guide: https://www.atlassian.com/git/tutorials/install-git 
@@ -89,7 +91,7 @@ d. Type “flutter” in the extensions search field, select Flutter in the list
 e. Click Reload to Activate to reload VS Code.
 7. The last Step would be to open up your console terminal (command prompt) and execute the command - flutter doctor which checks your environment and displays a report of the status of your Flutter installation. It will also point out any issues that need resolving.  
 8. Open up a new flutter project which has a demo app that’s pre-written. Run the app to get a feel of how flutter works.
-
+![Flutter Doctor](http://flutter-tutorials.com/wp-content/uploads/2017/08/Capture54.png)
 
 ## FREQUENT INSTALLATION ISSUES 
 A. If you face a problem running the flutter doctor command, like so:
