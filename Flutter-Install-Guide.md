@@ -1,6 +1,12 @@
 # Flutter Install Guide
 
 - Flutter is a new framework by Google that lets developers build cross-platform mobile apps with a single codebase written in Dart. 
+- Please follow the guide below to install the requisite software. Instructions are available for Windows, Ubuntu and MacOS. 
+- If you face any issues 
+
+    * Read the ```Frequent Installtion Issues``` at the end of this guide.
+
+    * Please reach out to us and we will help you get up and running with software. You can also directly come for the event and we will help you troubleshoot the installation there.  
 
 ## SOFTWARE CHECKLIST :
 
@@ -13,7 +19,7 @@
 
 Here’s a comprehensive guide to installing Flutter and Android Studios onto your system.
 
-### Windows -
+## Windows
 
 1. Make sure you have git installed in your systems. If not, follow the guide: https://www.atlassian.com/git/tutorials/install-git with the Use Git from Command Prompt option.
 
@@ -44,7 +50,7 @@ e. Click Reload to Activate to reload VS Code.
 ![Flutter Doctor](http://flutter-tutorials.com/wp-content/uploads/2017/08/Capture54.png)
 
 
-### Linux -
+## Linux
 
 1. Make sure you have git installed in your systems. If not, follow the guide: https://www.atlassian.com/git/tutorials/install-git
 2. Download the latest stable version of the Flutter SDK (v1.0.0) from the Flutter SDK Archive ( https://flutter.io/sdk-archive/#linux ). 
@@ -67,7 +73,8 @@ e. Click Reload to Activate to reload VS Code.
 8. The last Step would be to open up your console terminal (command prompt) and execute the command - flutter doctor which checks your environment and displays a report of the status of your Flutter installation. It will also point out any issues that need resolving. 
 9. Open up a new flutter project which has a demo app that’s pre-written. Run the app to get a feel of how flutter works.
 ![Flutter Doctor](http://flutter-tutorials.com/wp-content/uploads/2017/08/Capture54.png)
-### MacOS-
+
+## MacOS
 
 1. Make sure you have git installed in your systems. If not, follow the guide: https://www.atlassian.com/git/tutorials/install-git 
 2. Download the latest stable version of the Flutter SDK (v1.0.0) from the Flutter SDK Archive ( https://flutter.io/sdk-archive).
