@@ -30,6 +30,7 @@ Here’s a comprehensive guide to installing Flutter and Android Studios onto yo
 
 4. Moving on to Android Studio- download and install it from https://developer.android.com/studio  and prepare yourself for a somewhat long wait. Once it is installed, go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Platform-Tools, and Android SDK Build-Tools, which are required by Flutter when developing for Android.  Also, install Google USB Driver as we are going to use our phones to run the apps we create. \
 ![Installing Android SDK] (http://flutter-tutorials.com/wp-content/uploads/2017/08/Capture.png)
+
 5. We recommend using an editor like VSCode, a lightweight editor with flutter support, which you can download and add on the Flutter plugin. (https://code.visualstudio.com/) \
 a. Start VS Code. \
 b. Invoke View > Command Palette….\
@@ -45,13 +46,13 @@ e. Click Reload to Activate to reload VS Code.
 
 1. Make sure you have git installed in your systems. If not, follow the guide: https://www.atlassian.com/git/tutorials/install-git
 2. Download the latest stable version of the Flutter SDK (v1.0.0) from the Flutter SDK Archive ( https://flutter.io/sdk-archive/#linux ). 
-3. Extract the Flutter SDK. Navigate to the location of TAR file and run the following command.$ tar xf flutter_linux_v0.3.2-beta.tar.xz
+3. Extract the Flutter SDK. Navigate to the location of TAR file and run the following command.```$ tar xf flutter_linux_v0.3.2-beta.tar.xz```
 4. Add flutter/bin to PATH. To append complete path of flutter/bin to PATH variable, open .bash_profile  file in edit mode and add the following line at the end of the file.
  [PATH_TO_FLUTTER_SDK_DIRECTORY] = \
 a.Get the complete path to flutter sdk directory. This value changes based on where you extracted the SDK. Right click and open a terminal from the window where you extracted flutter. You can get the whole path by running pwd command in that terminal. \
-b.For UBUNTU, add the complete path of [PATH_TO_FLUTTER_SDK_DIRECTORY]/flutter/bin to PATH in .bashrc  file. Run the following command to open .bashrc file in edit mode. [You may also use vi or any other editor]. ~$ sudo nano ~ /.bashrc  \
-c.Add the following line at the end of the file and save.export PATH="[PATH_TO_FLUTTER_SDK_DIRECTORY]/flutter/bin:$PATH".For Example : export PATH= "downloads/flutter/flutter/bin:'''$PATH" \
-d.Restart the terminal and run following command.~$ echo $PATH Path to the flutter SDK bin folder should be echoed, along with the previous PATH value.
+b.For UBUNTU, add the complete path of [PATH_TO_FLUTTER_SDK_DIRECTORY]/flutter/bin to PATH in .bashrc  file. Run the following command to open .bashrc file in edit mode. [You may also use vi or any other editor]. ```~$ sudo nano ~ /.bashrc``` \
+c.Add the following line at the end of the file and save.export ```PATH="[PATH_TO_FLUTTER_SDK_DIRECTORY]/flutter/bin:$PATH"```.For Example : ```export PATH= "downloads/flutter/flutter/bin:$PATH"``` \
+d.Restart the terminal and run following command.```~$ echo $PATH``` The path to the flutter SDK bin folder should be echoed, along with the previous PATH value.
 5. Flutter SDK Setup is complete. 
 6. Moving on to Android Studio- download and install it from https://developer.android.com/studio  and prepare yourself for a somewhat long wait. Once it is installed, go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Platform-Tools, and Android SDK Build-Tools, which are required by Flutter when developing for Android.  
 7. We recommend using an editor like VSCode, a lightweight editor with flutter support, which you can download and add on the Flutter plugin. (https://code.visualstudio.com/) \
@@ -69,17 +70,17 @@ e. Click Reload to Activate to reload VS Code.
 1. Make sure you have git installed in your systems. If not, follow the guide: https://www.atlassian.com/git/tutorials/install-git 
 2. Download the latest stable version of the Flutter SDK (v1.0.0) from the Flutter SDK Archive ( https://flutter.io/sdk-archive).
 3. Extract the file in the desired location, for example:\
-                 cd ~/development  \
-$ unzip ~/Downloads/flutter_macos_v1.0.0-stable.zip   
+               ```  cd ~/development ``` \
+```$ unzip ~/Downloads/flutter_macos_v1.0.0-stable.zip   ```
 4. Set the Path using the following steps :\
 a. Determine the directory where you placed the Flutter SDK. You will need this in Step3. \
 b. Open (or create) $HOME/.bash_profile. The file path and filename might be different on your machine.\
 c. Add the following line and change [PATH_TO_FLUTTER_GIT_DIRECTORY] to be the path where you cloned Flutter’s git repo:\
-                       $ export PATH="$PATH:[PATH_TO_FLUTTER_GIT_DIRECTORY]/flutter/bin" \
+                      ``` $ export PATH="$PATH:[PATH_TO_FLUTTER_GIT_DIRECTORY]/flutter/bin" ```\
 d. Run source $HOME/.bash_profile to refresh the current window.\
 e. Verify that the flutter/bin directory is now in your PATH by running:\
-             $ echo $PATH 
-5. Moving on to Android Studio- download and install it from https://developer.android.com/studio  and prepare yourself for a somewhat long wait. Once it is installed, go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Platform-Tools, and Android SDK Build-Tools, which are required by Flutter when developing for Android.  
+           ```  $ echo $PATH ```
+5. Moving on to Android Studio- download and install it from (https://developer.android.com/studio)  and prepare yourself for a somewhat long wait. Once it is installed, go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Platform-Tools, and Android SDK Build-Tools, which are required by Flutter when developing for Android.  
 6. We recommend using an editor like VSCode, a lightweight editor with flutter support, which you can download and add on the Flutter plugin. (https://code.visualstudio.com/) \
 a. Start VS Code. \
 b.Invoke View > Command Palette….\
@@ -101,20 +102,20 @@ If the entry does not exist, create a new user variable named Path with the full
 2) Reboot your computer. Once both above steps are done, run flutter doctor once again.   
 
  B. If there is an issue with Android Licenses, try these:\
-Open your terminal \
-type flutter doctor --android-licenses \
-press y to accept every license.
+a. Open your terminal \
+b. Type flutter doctor ```--android-licenses``` \
+c. Press y to accept every license.
 
 C. Android Studio Gradle Build is taking too long -
 Following the steps will make it 10 times faster and reduce build time 90%
 First create a file named gradle.properties in the following directory:
 
-/home/<username>/.gradle/ (Linux) \
- /Users/<username>/.gradle/ (Mac) \
- C:\Users\<username>\.gradle (Windows) \
+```/home/<username>/.gradle/``` (Linux) \
+``` /Users/<username>/.gradle/ ```(Mac) \
+ ```C:\Users\<username>\.gradle ```(Windows) 
 
 Add this line to the file: \
-org.gradle.daemon=true org.gradle.parallel=true and try running the project again.
+```org.gradle.daemon=true org.gradle.parallel=true ```and try running the project again.
  
 
 
