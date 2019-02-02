@@ -1,6 +1,6 @@
-# FLUTTER INSTALL GUIDE 
+# Flutter Install Guide
 
-Flutter is a new tool offered by Google that lets developers build cross-platform applications that could be executed in different systems such as Android or iOS with just a common codebase. 
+- Flutter is a new framework by Google that lets developers build cross-platform mobile apps with a single codebase written in Dart. 
 
 ## SOFTWARE CHECKLIST :
 
